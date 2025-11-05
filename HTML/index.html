@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página con 3 Secciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sección 1 -->
+  <section id="seccion1">
+    <!-- Barra superior -->
+    <div class="top-bar">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="imagenes/logo.png" alt="Logo Empresa">
+      </div>
+
+      <!-- Menú -->
+      <div class="menu">
+        <ul>
+          <li><a href="#seccion2">Maravillas que puedes visitar</a></li>
+
+          <!-- Quienes somos con submenú -->
+          <li class="has-submenu">
+            <a href="#seccion3">Quienes somos</a>
+            <ul class="submenu">
+              <li><a href="documento/Nosotros.pdf" target="_blank">Descarga nuestra información</a></li>
+            </ul>
+          </li>
+
+          <!-- Contáctanos con submenú de redes con logos alineados -->
+          <li class="has-submenu">
+            <a href="#">Contáctanos</a>
+            <ul class="submenu">
+              <li>
+                <a href="#" class="red-social">
+                  <img src="redes/instagram.png" alt="Instagram" class="icono-redes"> @andesadventuretours
+                </a>
+              </li>
+              <li>
+                <a href="#" class="red-social">
+                  <img src="redes/facebook.png" alt="Facebook" class="icono-redes"> Andes Adventure Tours Bolivia
+                </a>
+              </li>
+              <li>
+                <a href="#" class="red-social">
+                  <img src="redes/tiktok.png" alt="TikTok" class="icono-redes"> @andesadventure.bo
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <!-- WhatsApp contacto -->
+      <div class="contacto-whatsapp">
+        <img src="redes/whatsapp.png" alt="WhatsApp" class="icono-whatsapp">
+        <span>+591 76543210</span>
+      </div>
+    </div>
+    
+    <!-- Video a la derecha -->
+    <div class="video-intro">
+      <video autoplay muted loop>
+        <source src="video/video.mp4" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+      </video>
+    </div>
+
+    <!-- Cuadro central con mensaje -->
+    <div class="typing-box">
+      <span id="text"></span>
+      <span class="cursor">•</span>
+    </div>
+
+    <!-- Imagen del niño en la esquina inferior izquierda -->
+    <img src="imagenes/niño.png" alt="Niño" class="niño-adorno">
+  </section>
+
+  <!-- Sección 2 -->
+  <section id="seccion2">
+    <div class="banner-cinta">
+      DESCUBRE LOS LUGARES MÁS INCREÍBLES DE BOLIVIA JUNTO A NOSOTROS
+    </div>
+
+    <img src="imagenes/turista.png" alt="Turista" class="turista-adorno">
+
+    <div class="wrapper">
+      <div class="inner" style="--quantity: 10; --radius: 500px;">
+        <!-- Cartas del carrusel -->
+        <div class="card" style="--index: 0;">
+          <div class="img">
+            <img src="imagenes/carta1.png" alt="Carta 1">
+            <div class="content">
+              <h3>Salar de Uyuni</h3>
+              <p>El espejo más grande del mundo. Un desierto de sal infinito que deslumbra con su reflejo mágico.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 1;">
+          <div class="img">
+            <img src="imagenes/carta2.png" alt="Carta 2">
+            <div class="content">
+              <h3>Laguna Colorada</h3>
+              <p>Un lago rojo intenso lleno de flamencos andinos. ¡Un espectáculo natural único!</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 2;">
+          <div class="img">
+            <img src="imagenes/carta3.png" alt="Carta 3">
+            <div class="content">
+              <h3>Nevado Sajama</h3>
+              <p>El techo de Bolivia con vistas impresionantes y termas rodeadas de naturaleza pura.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 3;">
+          <div class="img">
+            <img src="imagenes/carta4.png" alt="Carta 4">
+            <div class="content">
+              <h3>Parque Nacional Torotoro</h3>
+              <p>Cañones, cuevas y huellas de dinosaurios que te transportan al pasado.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 4;">
+          <div class="img">
+            <img src="imagenes/carta5.jpg" alt="Carta 5">
+            <div class="content">
+              <h3>Lago Titicaca</h3>
+              <p>El lago navegable más alto del planeta, hogar de culturas ancestrales y las islas flotantes de los Uros.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 5;">
+          <div class="img">
+            <img src="imagenes/carta6.jpg" alt="Carta 6">
+            <div class="content">
+              <h3>Valle de la Luna</h3>
+              <p>Formaciones rocosas surrealistas que parecen sacadas de otro planeta.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 6;">
+          <div class="img">
+            <img src="imagenes/carta7.jpg" alt="Carta 7">
+            <div class="content">
+              <h3>Yungas de La Paz</h3>
+              <p>Selva montañosa con rutas extremas y biodiversidad espectacular.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 7;">
+          <div class="img">
+            <img src="imagenes/carta8.jpeg" alt="Carta 8">
+            <div class="content">
+              <h3>Parque Nacional Madidi</h3>
+              <p>Una de las áreas con mayor biodiversidad del mundo, en plena Amazonía boliviana.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 8;">
+          <div class="img">
+            <img src="imagenes/carta9.jpeg" alt="Carta 9">
+            <div class="content">
+              <h3>Tiwanaku</h3>
+              <p>Misterioso sitio arqueológico precolombino lleno de historia y cultura ancestral.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="--index: 9;">
+          <div class="img">
+            <img src="imagenes/carta10.jpeg" alt="Carta 10">
+            <div class="content">
+              <h3>Illimani</h3>
+              <p>El majestuoso Illimani, orgullo de La Paz, cautiva con sus picos nevados y vistas espectaculares, ideal para los amantes de la montaña.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#seccion1" class="scroll-top">
+    <img src="imagenes/flecha.png">
+  </a>
+</section>
+  </section>
+
+  <!-- Sección 3: Quienes somos -->
+  <section id="seccion3">
+    <div class="cuadros-container">
+      
+      <!-- Misión -->
+      <div class="cuadro-ovalado" style="background-image: url('imagenes/mision.png');">
+        <div class="overlay">
+          <h2>Nuestra Misión</h2>
+          <p>Brindar experiencias inolvidables y únicas a nuestros visitantes, mostrando la belleza de Bolivia.</p>
+        </div>
+      </div>
+
+      <!-- Visión -->
+      <div class="cuadro-ovalado" style="background-image: url('imagenes/vision.png');">
+        <div class="overlay">
+          <h2>Nuestra Visión</h2>
+          <p>Ser reconocidos como la mejor empresa de turismo en Bolivia, combinando aventura y cultura.</p>
+        </div>
+      </div>
+
+      <!-- Clientes felices -->
+      <div class="cuadro-ovalado" style="background-image: url('imagenes/cliente.png');">
+        <div class="overlay">
+          <h2>Nuestros clientes no mienten</h2>
+          <p>Varias personas quedaron felices con nuestro servicio:</p>
+
+          <div class="clientes-lista">
+            <div class="cliente-item">
+              <img src="imagenes/persona2.png" alt="Juan P." class="foto-cliente">
+              <div class="info-cliente">
+                <p class="nombre-cliente">Juan P.</p>
+                <p class="estrellas">★★★★★</p>
+              </div>
+            </div>
+
+            <div class="cliente-item">
+              <img src="imagenes/persona3.png" alt="María L." class="foto-cliente">
+              <div class="info-cliente">
+                <p class="nombre-cliente">María L.</p>
+                <p class="estrellas">★★★★★</p>
+              </div>
+            </div>
+
+            <div class="cliente-item">
+              <img src="imagenes/persona1.png" alt="Carlos R." class="foto-cliente">
+              <div class="info-cliente">
+                <p class="nombre-cliente">Carlos R.</p>
+                <p class="estrellas">★★★★★</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+    <a href="#seccion1" class="scroll-top">
+    <img src="imagenes/flecha.png">
+  </a>
+</section>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
